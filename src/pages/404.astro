@@ -1,0 +1,11 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { site } from '../site.config';
+---
+
+<Layout title={`Page not found | ${site.productName}`} description={site.description}>
+  <main class="mx-auto flex min-h-screen max-w-xl flex-col items-center justify-center gap-4 px-5 text-center">
+    <h1 class="text-3xl font-semibold">Page not found</h1>
+    <a href="/" class="text-accent hover:text-accent-hover font-semibold">Back to reviews</a>
+  </main>
+</Layout>

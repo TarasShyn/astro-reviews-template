@@ -1,0 +1,107 @@
+---
+import StarRating from './StarRating.astro';
+import type { Review } from '../data/reviews';
+
+interface Props {
+  review: Review;
+  order: number;
+}
+
+const { review, order } = Astro.props;
+const initials = review.author
+  .split(/\s+/)
+  .slice(0, 2)
+  .map((word) => word[0]?.toUpperCase())
+  .join('');
+const formattedDate = new Date(review.date).toLocaleDateString('en-US', {
+  year: 'numeric',
+  month: 'short',
+  day: 'numeric',
+});
+---
+
+<article class="bg-l1 border-border rounded-2xl border p-5" style={`order:${order}`}>
+  <header class="flex items-center gap-3">
+    {
+      review.avatar ? (
+        <img
+          src={review.avatar}
+          alt=""
+          width="40"
+          height="40"
+          loading="lazy"
+          class="bg-l2 size-10 shrink-0 rounded-full object-cover"
+        />
+      ) : (
+        <span
+          class="bg-l2 text-secondary flex size-10 shrink-0 items-center justify-center rounded-full text-sm font-semibold"
+          aria-hidden="true"
+        >
+          {initials}
+        </span>
+      )
+    }
+
+    <div class="min-w-0 flex-1">
+      {
+        review.authorUrl ? (
+          <a
+            href={review.authorUrl}
+            rel="nofollow noopener"
+            target="_blank"
+            class="text-primary hover:text-accent block truncate text-[15px] font-semibold"
+          >
+            {review.author}
+          </a>
+        ) : (
+          <span class="text-primary block truncate text-[15px] font-semibold">{review.author}</span>
+        )
+      }
+      {
+        review.verified && (
+          <span class="text-positive mt-0.5 inline-flex items-center gap-1 text-xs font-medium">
+            <svg viewBox="0 0 512 512" width="12" height="12" fill="currentColor" aria-hidden="true">
+              <path d="M256 512c141.4 0 256-114.6 256-256S397.4 0 256 0S0 114.6 0 256S114.6 512 256 512zM369 209L241 337c-9.4 9.4-24.6 9.4-33.9 0l-64-64c-9.4-9.4-9.4-24.6 0-33.9s24.6-9.4 33.9 0l47 47L335 175c9.4-9.4 24.6-9.4 33.9 0s9.4 24.6 0 33.9z" />
+            </svg>
+            Verified customer
+          </span>
+        )
+      }
+    </div>
+  </header>
+
+  <div class="mt-4 flex items-center justify-between gap-3">
+    {
+      review.rating === undefined ? (
+        <span class="text-tertiary text-xs font-medium">{review.source} review</span>
+      ) : (
+        <div class="flex items-center gap-2">
+          <StarRating rating={review.rating} />
+          <span class="text-secondary text-xs font-semibold">{review.rating.toFixed(1)}</span>
+        </div>
+      )
+    }
+    <time datetime={review.date} class="text-tertiary shrink-0 text-xs">{formattedDate}</time>
+  </div>
+
+  <h3 class="text-primary mt-2 text-lg font-semibold text-balance">{review.title}</h3>
+
+  <div class="mt-2 space-y-2.5">
+    {review.body.map((paragraph) => <p class="text-secondary">{paragraph}</p>)}
+  </div>
+
+  {
+    review.sourceUrl && (
+      <footer class="border-border mt-4 border-t pt-3">
+        <a
+          href={review.sourceUrl}
+          rel="nofollow noopener"
+          target="_blank"
+          class="text-accent hover:text-accent-hover text-xs font-semibold"
+        >
+          Read the original on {review.source}
+        </a>
+      </footer>
+    )
+  }
+</article>
