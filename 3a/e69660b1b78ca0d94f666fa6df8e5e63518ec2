@@ -1,0 +1,23 @@
+README.md
+  s_645be8adecd724::t_f8af8c0de170ab 34-37,44
+package.json
+  s_645be8adecd724::t_98f01574011cc5 6
+pnpm-lock.yaml
+  s_645be8adecd724::t_aa59f23eb626f3 1-177
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3ae69660b1b78ca0d94f666fa6df8e5e63518ec2",
+  "prompts": {},
+  "sessions": {
+    "s_645be8adecd724": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f3928954-f37d-41c3-8984-c1ed7915c876",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Taras Shynkarenko <contact@tarasshynkarenko.com>"
+    }
+  }
+}
