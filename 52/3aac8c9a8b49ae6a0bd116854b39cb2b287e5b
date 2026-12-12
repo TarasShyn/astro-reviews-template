@@ -1,0 +1,33 @@
+bunfig.toml
+  s_645be8adecd724::t_7d787123d3f8ed 1-5
+oxlint.config.mts
+  s_645be8adecd724::t_1a0c1b130d4da1 1-10
+package.json
+  s_645be8adecd724::t_146f78d708bdb5 9-12,21-23
+pnpm-lock.yaml
+  s_645be8adecd724::t_045e930e013b37 18-26,761-824,828-979,1282-1287,1751-1767,2636-2671,2674-2748,3059-3073,3524-3555
+pnpm-workspace.yaml
+  s_645be8adecd724::t_bc22adf31a566b 2
+src/data/reviews.ts
+  s_645be8adecd724::t_924c1bac0f8b9a 44
+src/styles/global.css
+  s_645be8adecd724::t_7ccec2b712b405 1,23
+wrangler.jsonc
+  s_645be8adecd724::t_51a72c9f9adaf9 7-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "523aac8c9a8b49ae6a0bd116854b39cb2b287e5b",
+  "prompts": {},
+  "sessions": {
+    "s_645be8adecd724": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f3928954-f37d-41c3-8984-c1ed7915c876",
+        "model": "unknown"
+      },
+      "human_author": "Taras Shynkarenko <contact@tarasshynkarenko.com>"
+    }
+  }
+}
