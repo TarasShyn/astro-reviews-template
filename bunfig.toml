@@ -1,0 +1,5 @@
+[fmt]
+printWidth = 150
+singleQuote = true
+trailingComma = "es5"
+ignorePatterns = ["dist", ".astro", ".wrangler", "pnpm-lock.yaml"]

@@ -1,4 +1,4 @@
-@import "tailwindcss";
+@import 'tailwindcss';
 
 @custom-variant dark (&:where([data-mode="dark"], [data-mode="dark"] *));
 
@@ -20,7 +20,7 @@
   --positive: #15803d;
 }
 
-html[data-mode="dark"] {
+html[data-mode='dark'] {
   --surface-0: #0a0a0a;
   --surface-1: #171717;
   --surface-2: #262626;

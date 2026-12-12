@@ -6,6 +6,10 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
+    "lint": "oxlint --max-warnings 0",
+    "lint:fix": "oxlint --fix",
+    "format": "bun fmt",
+    "check-format": "bun fmt --check",
     "preview": "astro preview",
     "deploy": "astro build && wrangler deploy"
   },
@@ -14,6 +18,9 @@
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.1.17",
+    "bun": "1.4.5",
+    "oxlint": "1.96.0",
+    "oxlint-tsgolint": "7.0.2009",
     "tailwindcss": "^4.1.17",
     "wrangler": "^4.131.2"
   },

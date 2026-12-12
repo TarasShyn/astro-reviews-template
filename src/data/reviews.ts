@@ -41,9 +41,7 @@ export const reviews: Review[] = [
   {
     id: 'sample-review-3',
     title: 'A write-up without a star rating',
-    body: [
-      'Blog posts and social media write-ups often have no rating. Leave out the rating field and the card shows the source name instead.',
-    ],
+    body: ['Blog posts and social media write-ups often have no rating. Leave out the rating field and the card shows the source name instead.'],
     author: 'Blog Author',
     verified: false,
     date: '2026-01-05',
