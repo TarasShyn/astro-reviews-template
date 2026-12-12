@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "type": "module",
   "private": true,
+  "packageManager": "pnpm@12.26.0",
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
@@ -23,11 +24,5 @@
     "oxlint-tsgolint": "7.0.2009",
     "tailwindcss": "^4.1.17",
     "wrangler": "^4.131.2"
-  },
-  "pnpm": {
-    "onlyBuiltDependencies": [
-      "esbuild",
-      "workerd"
-    ]
   }
 }

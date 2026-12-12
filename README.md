@@ -31,17 +31,17 @@ Only publish reviews you have permission to republish. Keep them word for word. 
 ## Commands
 
 ```bash
-pnpm dev       # local dev server
-pnpm build     # static build to dist/
-pnpm preview   # serve the built site
-pnpm deploy    # build, then deploy to Cloudflare Workers
+pnpm dev         # local dev server
+pnpm build       # static build to dist/
+pnpm preview     # serve the built site
+pnpm run deploy  # build, then deploy to Cloudflare Workers
 ```
 
 ## Deploying
 
 The build output in `dist/` is static, so any static host works: Netlify, Vercel, GitHub Pages or an S3 bucket.
 
-For Cloudflare, set `name` in `wrangler.jsonc` and run `pnpm deploy`. To serve it on your own domain, add a route:
+For Cloudflare, set `name` in `wrangler.jsonc` and run `pnpm run deploy`. To serve it on your own domain, add a route:
 
 ```jsonc
 "routes": [{ "pattern": "reviews.example.com", "custom_domain": true }]
